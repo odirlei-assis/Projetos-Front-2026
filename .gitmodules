@@ -1,0 +1,24 @@
+[submodule "Creme-Galactico-com-Back-End-e-Front-End"]
+	path = Creme-Galactico-com-Back-End-e-Front-End
+	url = https://github.com/robertwsouza6-tech/Creme-Galactico-com-Back-End-e-Front-End.git
+[submodule "grao-e-aroma-home"]
+	path = grao-e-aroma-home
+	url = https://github.com/mandramos/grao-e-aroma-home.git
+[submodule "Toque-de-Ouro-Final"]
+	path = Toque-de-Ouro-Final
+	url = https://github.com/CamilaFerrie/Toque-de-Ouro-Final.git
+[submodule "Pequeno-Forno"]
+	path = Pequeno-Forno
+	url = https://github.com/rafaela-roque/Projeto-Final-Pequeno-Forno.git
+[submodule "Alquimia"]
+	path = Alquimia
+	url = https://github.com/Marceloggmes/Projeto-Alquimia.git
+[submodule "pet-s-companion-react-v100"]
+	path = pet-s-companion-react-v100
+	url = https://github.com/nanywocean/pet-s-companion-react-v100.git
+[submodule "dalia"]
+	path = dalia
+	url = https://github.com/ryanxps53/projeto-dalia.git
+[submodule "Estante-Independente"]
+	path = Estante-Independente
+	url = https://github.com/vsouzza/Projeto-Estante-Independente.git
