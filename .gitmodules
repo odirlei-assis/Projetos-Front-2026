@@ -16,8 +16,8 @@
 [submodule "pet-s-companion-react-v100"]
 	path = pet-s-companion-react-v100
 	url = https://github.com/nanywocean/pet-s-companion-react-v100.git
-[submodule "dalia"]
-	path = dalia
+[submodule "projeto-dalia"]
+	path = projeto-dalia
 	url = https://github.com/ryanxps53/projeto-dalia.git
 [submodule "Estante-Independente"]
 	path = Estante-Independente
